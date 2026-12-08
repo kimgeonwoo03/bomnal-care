@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "봄날 케어 앤 뷰티",
+    "slug": "salon-pos",
+    "scheme": "salonpos",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.bomnalcare.salonpos",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF5EF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "name": "봄날 케어 앤 뷰티"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-router",
+      "expo-font",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFCFA",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 144,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ddd37bdc-18ae-4750-8a38-869d99a00399"
+      }
+    },
+    "owner": "noru03"
+  }
+}

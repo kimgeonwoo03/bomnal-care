@@ -1,0 +1,47 @@
+# Local design references and assistant configuration
+/design-reference/
+**/.claude/
+**/.codex/
+
+# Dependencies and generated outputs
+**/node_modules/
+**/.expo/
+**/.vercel/
+**/dist/
+**/dist-web/
+**/web-build/
+**/coverage/
+**/.kotlin/
+**/*.tsbuildinfo
+**/expo-env.d.ts
+**/android/
+**/ios/
+
+# Credentials and environment files
+**/.env*
+!**/.env.example
+**/credentials.json
+**/*.jks
+**/*.keystore
+**/*.p8
+**/*.p12
+**/*.key
+**/*.pem
+**/*.mobileprovision
+
+# User data and binary builds
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite-*
+**/*.sqlite3
+**/salon-backup-*.json
+**/*.apk
+**/*.aab
+**/*.ipa
+
+# Logs and OS files
+**/*-debug.log*
+**/*-error.log*
+**/.DS_Store
+**/Thumbs.db
